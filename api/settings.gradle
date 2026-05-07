@@ -1,0 +1,6 @@
+rootProject.name = 'api'
+
+dependencies {
+    implementation project(":db")
+    implementation project(":service")
+}

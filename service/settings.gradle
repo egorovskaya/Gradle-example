@@ -1,0 +1,5 @@
+rootProject.name = 'service'
+
+dependencies {
+    implementation project(":db")
+}
